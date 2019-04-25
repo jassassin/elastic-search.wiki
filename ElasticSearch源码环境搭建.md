@@ -22,3 +22,16 @@ grant {
 ```
 ![idea](https://github.com/jassassin/elastic-search/blob/master/local-es-idea.png)
 ## 远程调试
+* idea: run -> Edit Configurations -> + -> es-remote
+* elasticsearch/config/jvm.options添加
+```
+# 远程调试
+-agentlib:jdwp=transport=dt_socket,server=y,suspend=n,address=5005
+```
+* 重启elasticsearch
+* 修改es-remote/Configuration/host、port远程连接到elasticsearch
+![idea](https://github.com/jassassin/elastic-search/blob/master/remote-es-idea.png)
+* 运行es-remote输出如下内容
+```
+Connected to the target VM, address: 'my-test:5005', transport: 'socket'
+```
