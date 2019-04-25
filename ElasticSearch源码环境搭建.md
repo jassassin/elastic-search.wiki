@@ -30,6 +30,7 @@ grant {
 ```
 * 重启elasticsearch
 * 修改es-remote/Configuration/host、port远程连接到elasticsearch
+
 ![idea](https://github.com/jassassin/elastic-search/blob/master/remote-es-idea.png)
 * 运行es-remote输出如下内容
 ```
